@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Agent run history / generated reports (regenerated each run)
+runs/
+
+# Secrets — never commit an API key
+.env
+
+# macOS
+.DS_Store

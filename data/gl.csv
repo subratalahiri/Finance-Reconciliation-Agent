@@ -1,0 +1,13 @@
+gl_id,date,amount,description
+GL-001,2025-07-01,-1200.00,Office Rent July
+GL-002,2025-07-02,-89.50,AWS Cloud Services
+GL-003,2025-07-03,4500.00,Customer Payment - Acme Corp
+GL-004,2025-07-05,-312.40,Office Supplies - Staples
+GL-005,2025-07-08,-2000.00,Contractor Payment - J Rivera
+GL-006,2025-07-10,-1000.00,Vendor Payment - Northwind Logistics
+GL-007,2025-07-12,-45.00,Software Subscription - Figma
+GL-008,2025-07-15,3200.00,Customer Payment - Globex Inc
+GL-009,2025-07-18,-560.75,Utilities - PowerCo
+GL-010,2025-07-22,-150.00,Team Lunch - client meeting
+GL-011,2025-07-25,-4200.00,Payroll Adjustment
+GL-012,2025-07-31,-99.00,Zoom Subscription
